@@ -25,5 +25,5 @@ A learning project to build a document question-answering application that retri
 [View project repository](https://github.com/subhan-ai-ml/AI-Powered-PDF-Chatbot-RAG)
 
 ## Connect With Me
-- **LinkedIn:** [Subhan Khan](https://www.linkedin.com/in/mr-subhan-027a42217/)
+- **LinkedIn:** [Subhan](https://www.linkedin.com/in/mr-subhan-027a42217/)
 - **GitHub:** [@subhan-ai-ml](https://github.com/subhan-ai-ml)
